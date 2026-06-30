@@ -1,0 +1,10 @@
+{
+  "name": "@ai-starter/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "devDependencies": {
+    "@cloudflare/workers-types": "catalog:"
+  }
+}
